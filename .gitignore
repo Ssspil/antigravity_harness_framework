@@ -1,0 +1,60 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V1
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotbackup
+.VolumeIcon.icns
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# Node / React / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+.npm
+.eslintcache
+.stylelintcache
+.yarn-clean
+.yarn/
+.pnpm-debug.log*
+
+# Spring Boot (Maven/Gradle)
+bin/
+build/
+target/
+.gradle/
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4db
+*.log
+hs_err_pid*
+replay_pid*
+
+# phase execution outputs
+phases/**/phase*-output.json
+phases/**/step*-output.json

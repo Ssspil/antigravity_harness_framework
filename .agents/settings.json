@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./gradlew test 2>&1 && ./gradlew build -x test 2>&1"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "run_command|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if echo \"$CLAUDE_TOOL_INPUT\" | grep -qE 'rm\\s+-rf|git\\s+push\\s+--force|git\\s+reset\\s+--hard|DROP\\s+TABLE|ALTER\\s+TABLE|DELETE\\s+FROM|UPDATE\\s+'; then echo 'BLOCKED: 위험한 명령어(파일 삭제, 강제 푸시, 하드 리셋, DB 수정 등)가 감지되었습니다.' >&2; exit 2; fi"
+          }
+        ]
+      }
+    ]
+  }
+}
